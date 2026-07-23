@@ -1,0 +1,5 @@
+entrypoint = "src/Counter.sol"
+run = "forge test"
+
+[nix]
+channel = "stable-24_05"
